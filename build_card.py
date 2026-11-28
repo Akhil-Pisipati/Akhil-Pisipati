@@ -142,7 +142,33 @@ def parse(u):
         for e in r["languages"]["edges"]:
             sizes[e["node"]["name"]] = sizes.get(e["node"]["name"], 0) + e["size"]
     total = sum(sizes.values())
-    langs = [(n, round(100 * s / total)) for n, s in sorted(sizes.items(), key=lambda kv: -kv[1])[:5]] if total else []
+    
+repos = u["repositories"]["nodes"]
+excluded = {
+    "Dockerfile",
+    "Makefile",
+    "HTML",
+    "CSS",
+    "Shell",
+    "YAML",
+}
+sizes = {}
+for r in repos:
+    for e in r["languages"]["edges"]:
+        name = e["node"]["name"]
+
+        if name not in excluded:
+            sizes[name] = sizes.get(name, 0) + e["size"]
+total = sum(sizes.values())
+
+langs = [
+    (n, round(100 * s / total))
+    for n, s in sorted(
+        sizes.items(),
+        key=lambda kv: -kv[1]
+    )[:5]
+] if total else []
+
     projects = [(p["name"], p["description"] or "No description yet", (p["primaryLanguage"] or {}).get("name", "Main language"),
                  p["stargazerCount"], p["forkCount"]) for p in u["pinnedItems"]["nodes"] if p]
     while len(projects) < 4:
