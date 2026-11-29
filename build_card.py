@@ -201,7 +201,11 @@ text{{font-family:{SANS}}}
 @keyframes sweep{{0%{{transform:translateX(-150px)}}30%,100%{{transform:translateX(440px)}}}}
 .glow{{animation:pulse 3s ease-in-out infinite}}
 @keyframes pulse{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
-@media (prefers-reduced-motion:reduce){{.cell,.shine,.glow{{animation:none}}.shine{{display:none}}}}
+.bld{{transform-box:fill-box;transform-origin:50% 100%;animation:rise 9s ease-in-out infinite both}}
+@keyframes rise{{0%{{transform:scaleY(0)}}12%{{transform:scaleY(1.06)}}16%,86%{{transform:scaleY(1)}}100%{{transform:scaleY(0)}}}}
+.lead{{animation:lead 9s ease-in-out infinite both}}
+@keyframes lead{{0%,20%{{opacity:0}}28%,86%{{opacity:1}}100%{{opacity:0}}}}
+@media (prefers-reduced-motion:reduce){{.cell,.shine,.glow,.bld,.lead{{animation:none}}.shine{{display:none}}}}
 </style>
 <rect width="860" height="1600" fill="{BG}"/>
 <rect x="25" y="25" width="810" height="340" rx="16" fill="{BG}" stroke="url(#g)" stroke-width="2"/>
@@ -285,14 +289,16 @@ text{{font-family:{SANS}}}
             topc = "#FFFFFF" if is_best else mix(front, "#FFFFFF", .28)
             side = "#94A3B8" if is_best else mix(front, "#000000", .38)
             st = f' stroke="{BORDER}" stroke-width=".6"' if lv[col][row] == 0 and not is_best else ""
-            a(f'<rect x="{x}" y="{t:.1f}" width="{BW}" height="{H:.1f}" fill="{front}"{st}/>'
+            delay = round((6 - k) * 0.0 + k * 0.22 + col * 0.03, 2)
+            a(f'<g class="bld" style="animation-delay:{delay}s">'
+              f'<rect x="{x}" y="{t:.1f}" width="{BW}" height="{H:.1f}" fill="{front}"{st}/>'
               f'<polygon points="{x},{t:.1f} {x + TDX},{t - TDY:.1f} {x + BW + TDX},{t - TDY:.1f} {x + BW},{t:.1f}" fill="{topc}"/>'
-              f'<polygon points="{x + BW},{t:.1f} {x + BW + TDX},{t - TDY:.1f} {x + BW + TDX},{base - TDY:.1f} {x + BW},{base}" fill="{side}"/>')
+              f'<polygon points="{x + BW},{t:.1f} {x + BW + TDX},{t - TDY:.1f} {x + BW + TDX},{base - TDY:.1f} {x + BW},{base}" fill="{side}"/></g>')
             if is_best:
                 best_top = (x + BW / 2 + 2, t - TDY)
     if best_top:
         bx, by = best_top
-        a(f'<line x1="{bx:.1f}" y1="{by - 4:.1f}" x2="{bx:.1f}" y2="1352" stroke="{BEST}" stroke-width="1.5"/><text x="{bx + 8:.1f}" y="1356" class="lab" style="fill:{BEST}">Best day</text>')
+        a(f'<g class="lead"><line x1="{bx:.1f}" y1="{by - 4:.1f}" x2="{bx:.1f}" y2="1352" stroke="{BEST}" stroke-width="1.5"/><text x="{bx + 8:.1f}" y="1356" class="lab" style="fill:{BEST}">Best day</text></g>')
     a(f'<text x="580" y="1380" class="lab">Each building is one day.</text><text x="580" y="1398" class="lab">Taller means more contributions that day.</text>')
 
     a(f'<text x="24" y="1572" font-size="13" fill="{SEC}">github.com/{esc(c["username"])}</text><text x="836" y="1572" font-size="12" fill="{LAB}" text-anchor="end">{esc(d["note"])}</text></svg>')
