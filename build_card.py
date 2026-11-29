@@ -19,6 +19,10 @@ CONFIG = dict(
     tagline="Fintech and data/AI · open source · working toward GSoC",
     quote="Ship small, learn fast.",             # sample line: replace with yours
     status="Currently building My Bud, a planner web app.",
+    # Top languages. "manual" shows the list below (best while you have few public repos).
+    # "auto" measures your public GitHub code, and falls back to this list if there is none yet.
+    languages_source="manual",
+    languages=[("TypeScript", 40), ("Python", 35), ("JavaScript", 15), ("CSS", 10)],   # EDIT ME: your own estimate
     pfp=os.path.join(HERE, "pfp.jpg"),
     out=os.path.join(HERE, "card.svg"),
 )
@@ -35,6 +39,22 @@ DOT_COL = [EMPTY, RED_LIGHT, RED_LIGHT, RED, RED]
 SANS = '"Segoe UI", system-ui, -apple-system, sans-serif'
 WEEKS = 26
 PREVIEW = os.environ.get("PREVIEW_SHINE") == "1"   # freeze the shine mid-sweep for a still image
+
+
+BADGES = {"TypeScript": "TS", "JavaScript": "JS", "Python": "PY", "HTML": "HT", "CSS": "CS", "Java": "JV",
+          "C++": "C+", "C": "C", "C#": "C#", "Go": "GO", "Rust": "RS", "Kotlin": "KT", "Dart": "DT", "PHP": "PH",
+          "Ruby": "RB", "Swift": "SW", "Shell": "SH", "SQL": "SQ", "Vue": "VU", "Jupyter Notebook": "NB", "R": "R"}
+SKY = ["#1A1D26", "#4B1D1D", "#991B1B", "#DC2626", "#F87171"]
+
+
+def badge(name):
+    return BADGES.get(name, name[:2].upper())
+
+
+def mix(a, b, t):
+    pa = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
+    pb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#%02X%02X%02X" % tuple(round(x + (y - x) * t) for x, y in zip(pa, pb))
 
 
 def esc(s):
@@ -160,9 +180,9 @@ def render(d):
     pfp = base64.b64encode(open(c["pfp"], "rb").read()).decode() if os.path.exists(c["pfp"]) else ""
     o = []
     a = o.append
-    a(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1330" width="860" height="1330" role="img" aria-labelledby="t d">
+    a(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1600" width="860" height="1600" role="img" aria-labelledby="t d">
 <title id="t">{esc(c["name"])}'s GitHub profile card</title>
-<desc id="d">Profile, about, pinned projects, top languages and a 26 week activity map.</desc>
+<desc id="d">Profile, about, pinned projects, languages, a 26 week activity map and a commit skyline.</desc>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{G1}"/><stop offset="0.5" stop-color="{G2}"/><stop offset="1" stop-color="{G3}"/></linearGradient>
 <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#991B1B"/><stop offset="1" stop-color="#DC2626"/></linearGradient>
@@ -183,7 +203,7 @@ text{{font-family:{SANS}}}
 @keyframes pulse{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
 @media (prefers-reduced-motion:reduce){{.cell,.shine,.glow{{animation:none}}.shine{{display:none}}}}
 </style>
-<rect width="860" height="1330" fill="{BG}"/>
+<rect width="860" height="1600" fill="{BG}"/>
 <rect x="25" y="25" width="810" height="340" rx="16" fill="{BG}" stroke="url(#g)" stroke-width="2"/>
 <g transform="rotate(-4 196 194)">
 <rect x="57" y="57" width="278" height="274" rx="16" fill="{SURF}"/>
@@ -212,14 +232,17 @@ text{{font-family:{SANS}}}
         desc = desc if len(desc) <= 52 else desc[:49] + "..."
         a(f'<rect x="{x + .5}" y="{y + .5}" width="397" height="104" rx="16" fill="{SURF}" stroke="{BORDER}"/><text x="{x + 20}" y="{y + 34}" font-size="17" font-weight="700" fill="{TXT}">{esc(n)}</text><text x="{x + 20}" y="{y + 58}" font-size="13" fill="{SEC}">{esc(desc)}</text><circle cx="{x + 26}" cy="{y + 82}" r="5" fill="#DC2626"/><text x="{x + 38}" y="{y + 86}" font-size="13" fill="{SEC}">{esc(lang)}</text><text x="{x + 170}" y="{y + 86}" font-size="13" fill="{SEC}">Stars {st}</text><text x="{x + 252}" y="{y + 86}" font-size="13" fill="{SEC}">Forks {fk}</text>')
 
-    a(f'<rect x="24.5" y="776.5" width="811" height="196" rx="16" fill="{SURF}" stroke="{BORDER}"/><text x="44" y="806" class="h">Top languages</text>')
-    if d["langs"]:
-        top = max(p for _, p in d["langs"]) or 1
-        for i, (n, p) in enumerate(d["langs"]):
+    use_manual = c["languages_source"] == "manual" or not d["langs"]
+    langs = c["languages"] if use_manual else d["langs"]
+    lang_title = "Languages I use" if use_manual else "Top languages"
+    a(f'<rect x="24.5" y="776.5" width="811" height="196" rx="16" fill="{SURF}" stroke="{BORDER}"/><text x="44" y="806" class="h">{lang_title}</text>')
+    if langs:
+        top = max(p for _, p in langs) or 1
+        for i, (n, p) in enumerate(langs[:5]):
             cy = 836 + i * 28
-            a(f'<rect x="44" y="{cy - 11}" width="26" height="22" rx="5" fill="{TRACK}" stroke="{BORDER}"/><text x="57" y="{cy + 4}" font-size="11" font-weight="700" fill="{TXT}" text-anchor="middle">{esc(n[:2].upper())}</text><text x="82" y="{cy + 5}" font-size="14" fill="{TXT}">{esc(n)}</text><rect x="210" y="{cy - 5}" width="510" height="10" rx="5" fill="{TRACK}"/><rect x="210" y="{cy - 5}" width="{max(8, round(510 * p / top))}" height="10" rx="5" fill="url(#bar)"/><text x="810" y="{cy + 6}" font-size="18" font-weight="700" fill="{TXT}" text-anchor="end">{p}%</text>')
+            a(f'<rect x="44" y="{cy - 11}" width="26" height="22" rx="5" fill="{TRACK}" stroke="{BORDER}"/><text x="57" y="{cy + 4}" font-size="11" font-weight="700" fill="{TXT}" text-anchor="middle">{esc(badge(n))}</text><text x="82" y="{cy + 5}" font-size="14" fill="{TXT}">{esc(n)}</text><rect x="210" y="{cy - 5}" width="510" height="10" rx="5" fill="{TRACK}"/><rect x="210" y="{cy - 5}" width="{max(8, round(510 * p / top))}" height="10" rx="5" fill="url(#bar)"/><text x="810" y="{cy + 6}" font-size="18" font-weight="700" fill="{TXT}" text-anchor="end">{p}%</text>')
     else:
-        a(f'<text x="44" y="860" font-size="14" fill="{SEC}">Languages will show here after your first public repository.</text>')
+        a(f'<text x="44" y="860" font-size="14" fill="{SEC}">Add your languages in CONFIG, or push a public repository.</text>')
 
     # activity: dot sizes
     a(f'<rect x="24.5" y="996.5" width="811" height="262" rx="16" fill="{SURF}" stroke="{BORDER}"/><text x="44" y="1026" class="h">Activity, last 26 weeks</text>')
@@ -245,7 +268,34 @@ text{{font-family:{SANS}}}
         y = 1066 + i * 52
         a(f'<text x="580" y="{y}" class="lab">{l}</text><text x="580" y="{y + 26}" font-size="22" font-weight="700" fill="{TXT}">{v}</text>')
 
-    a(f'<text x="24" y="1296" font-size="13" fill="{SEC}">github.com/{esc(c["username"])}</text><text x="836" y="1296" font-size="12" fill="{LAB}" text-anchor="end">{esc(d["note"])}</text></svg>')
+    # skyline
+    a(f'<rect x="24.5" y="1282.5" width="811" height="250" rx="16" fill="{SURF}" stroke="{BORDER}"/><text x="44" y="1312" class="h">Commit skyline, last 26 weeks</text>')
+    X0, Y0, SP, BW, TDX, TDY = 44, 1494, 18, 13, 5, 4
+    best_top = None
+    for k in range(6, -1, -1):                      # far rows first, so near rows cover them
+        row = 6 - k
+        for col in range(WEEKS):
+            cnt = d["cols"][col][row]
+            H = min(56, 3 + math.sqrt(cnt) * 9)
+            x = X0 + col * SP + k * 4
+            base = Y0 - k * 8
+            t = base - H
+            is_best = (col, row) == (bc, br)
+            front = BEST if is_best else SKY[lv[col][row]]
+            topc = "#FFFFFF" if is_best else mix(front, "#FFFFFF", .28)
+            side = "#94A3B8" if is_best else mix(front, "#000000", .38)
+            st = f' stroke="{BORDER}" stroke-width=".6"' if lv[col][row] == 0 and not is_best else ""
+            a(f'<rect x="{x}" y="{t:.1f}" width="{BW}" height="{H:.1f}" fill="{front}"{st}/>'
+              f'<polygon points="{x},{t:.1f} {x + TDX},{t - TDY:.1f} {x + BW + TDX},{t - TDY:.1f} {x + BW},{t:.1f}" fill="{topc}"/>'
+              f'<polygon points="{x + BW},{t:.1f} {x + BW + TDX},{t - TDY:.1f} {x + BW + TDX},{base - TDY:.1f} {x + BW},{base}" fill="{side}"/>')
+            if is_best:
+                best_top = (x + BW / 2 + 2, t - TDY)
+    if best_top:
+        bx, by = best_top
+        a(f'<line x1="{bx:.1f}" y1="{by - 4:.1f}" x2="{bx:.1f}" y2="1352" stroke="{BEST}" stroke-width="1.5"/><text x="{bx + 8:.1f}" y="1356" class="lab" style="fill:{BEST}">Best day</text>')
+    a(f'<text x="580" y="1380" class="lab">Each building is one day.</text><text x="580" y="1398" class="lab">Taller means more contributions that day.</text>')
+
+    a(f'<text x="24" y="1572" font-size="13" fill="{SEC}">github.com/{esc(c["username"])}</text><text x="836" y="1572" font-size="12" fill="{LAB}" text-anchor="end">{esc(d["note"])}</text></svg>')
     return "\n".join(o)
 
 
