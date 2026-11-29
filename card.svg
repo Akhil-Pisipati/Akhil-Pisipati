@@ -35,8 +35,8 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <text x="376" y="80" class="lab">GitHub profile</text><text x="376" y="122" font-size="38" font-weight="700" fill="#F1F5F9">@Akhil-Pisipati</text><text x="376" y="152" font-size="15" fill="#A8B1C2">Fintech and data/AI · open source · working toward GSoC</text>
 <rect x="376" y="176" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="396" y="216" font-size="28" font-weight="700" fill="#F1F5F9">0</text><text x="396" y="238" class="lab">Stars</text>
 <rect x="602" y="176" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="216" font-size="28" font-weight="700" fill="#F1F5F9">5</text><text x="622" y="238" class="lab">Followers</text>
-<rect x="376" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="396" y="308" font-size="28" font-weight="700" fill="#F1F5F9">182</text><text x="396" y="330" class="lab">Contributions, this year</text>
-<rect x="602" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="308" font-size="28" font-weight="700" fill="#F1F5F9">1</text><text x="622" y="330" class="lab">Current streak, days</text>
+<rect x="376" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="396" y="308" font-size="28" font-weight="700" fill="#F1F5F9">199</text><text x="396" y="330" class="lab">Contributions, this year</text>
+<rect x="602" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="308" font-size="28" font-weight="700" fill="#F1F5F9">2</text><text x="622" y="330" class="lab">Current streak, days</text>
 <rect x="24.5" y="388.5" width="811" height="88" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="414" class="lab">About</text><text x="44" y="442" font-size="17" font-style="italic" fill="#F1F5F9">“Ship small, learn fast.”</text><text x="44" y="464" font-size="14" fill="#A8B1C2">Currently building My Bud, a planner web app.</text>
 <text x="24" y="512" class="h">Pinned projects</text>
 <rect x="24.5" y="526.5" width="397" height="104" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="560" font-size="17" font-weight="700" fill="#F1F5F9">Project 1</text><text x="44" y="584" font-size="13" fill="#A8B1C2">Pin a repository to show it here</text><circle cx="50" cy="608" r="5" fill="#DC2626"/><text x="62" y="612" font-size="13" fill="#A8B1C2">Main language</text><text x="194" y="612" font-size="13" fill="#A8B1C2">Stars 0</text><text x="276" y="612" font-size="13" fill="#A8B1C2">Forks 0</text>
@@ -47,12 +47,12 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <rect x="44" y="825" width="26" height="22" rx="5" fill="#1C1F2A" stroke="#272A36"/><text x="57" y="840" font-size="11" font-weight="700" fill="#F1F5F9" text-anchor="middle">PY</text><text x="82" y="841" font-size="14" fill="#F1F5F9">Python</text><rect x="210" y="831" width="510" height="10" rx="5" fill="#1C1F2A"/><rect x="210" y="831" width="510" height="10" rx="5" fill="url(#bar)"/><text x="810" y="842" font-size="18" font-weight="700" fill="#F1F5F9" text-anchor="end">100%</text>
 <rect x="44" y="853" width="26" height="22" rx="5" fill="#1C1F2A" stroke="#272A36"/><text x="57" y="868" font-size="11" font-weight="700" fill="#F1F5F9" text-anchor="middle">DO</text><text x="82" y="869" font-size="14" fill="#F1F5F9">Dockerfile</text><rect x="210" y="859" width="510" height="10" rx="5" fill="#1C1F2A"/><rect x="210" y="859" width="8" height="10" rx="5" fill="url(#bar)"/><text x="810" y="870" font-size="18" font-weight="700" fill="#F1F5F9" text-anchor="end">0%</text>
 <rect x="24.5" y="996.5" width="811" height="262" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="1026" class="h">Activity, last 26 weeks</text>
-<text x="62" y="1058" class="lab">Jun</text>
-<text x="134" y="1058" class="lab">Jul</text>
-<text x="206" y="1058" class="lab">Aug</text>
-<text x="296" y="1058" class="lab">Sep</text>
-<text x="368" y="1058" class="lab">Oct</text>
-<text x="440" y="1058" class="lab">Nov</text>
+<text x="44" y="1058" class="lab">Jun</text>
+<text x="116" y="1058" class="lab">Jul</text>
+<text x="188" y="1058" class="lab">Aug</text>
+<text x="278" y="1058" class="lab">Sep</text>
+<text x="350" y="1058" class="lab">Oct</text>
+<text x="422" y="1058" class="lab">Nov</text>
 <circle class="cell" style="animation-delay:0.0s" cx="51" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.004s" cx="51" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.008s" cx="51" cy="1117" r="1.6" fill="#7A8398"/>
@@ -135,22 +135,22 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <circle class="cell" style="animation-delay:0.316s" cx="249" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.32s" cx="249" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.324s" cx="249" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.328s" cx="249" cy="1171" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.328s" cx="249" cy="1171" r="3.2" fill="#F87171"/>
 <circle class="cell" style="animation-delay:0.332s" cx="249" cy="1189" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.336s" cx="267" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.34s" cx="267" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.344s" cx="267" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.348s" cx="267" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.352s" cx="267" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.356s" cx="267" cy="1171" r="3.2" fill="#F87171"/>
-<circle class="cell" style="animation-delay:0.36s" cx="267" cy="1189" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.356s" cx="267" cy="1171" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.36s" cx="267" cy="1189" r="4.6" fill="#F87171"/>
 <circle class="cell" style="animation-delay:0.364s" cx="285" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.368s" cx="285" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.372s" cx="285" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.376s" cx="285" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.38s" cx="285" cy="1153" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.384s" cx="285" cy="1171" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.388s" cx="285" cy="1189" r="4.6" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.388s" cx="285" cy="1189" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.392s" cx="303" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.396s" cx="303" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.4s" cx="303" cy="1117" r="1.6" fill="#7A8398"/>
@@ -191,50 +191,50 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <circle class="cell" style="animation-delay:0.54s" cx="393" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.544s" cx="393" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.548s" cx="393" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.552s" cx="393" cy="1171" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.552s" cx="393" cy="1171" r="6.0" fill="#EF4444"/>
 <circle class="cell" style="animation-delay:0.556s" cx="393" cy="1189" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.56s" cx="411" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.564s" cx="411" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.568s" cx="411" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.572s" cx="411" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.576s" cx="411" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.58s" cx="411" cy="1171" r="6.0" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.58s" cx="411" cy="1171" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.584s" cx="411" cy="1189" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.588s" cx="429" cy="1081" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.588s" cx="429" cy="1081" r="3.2" fill="#F87171"/>
 <circle class="cell" style="animation-delay:0.592s" cx="429" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.596s" cx="429" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.6s" cx="429" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.604s" cx="429" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.608s" cx="429" cy="1171" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.608s" cx="429" cy="1171" r="3.2" fill="#F87171"/>
 <circle class="cell" style="animation-delay:0.612s" cx="429" cy="1189" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.616s" cx="447" cy="1081" r="3.2" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.616s" cx="447" cy="1081" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.62s" cx="447" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.624s" cx="447" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.628s" cx="447" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.632s" cx="447" cy="1153" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.636s" cx="447" cy="1171" r="3.2" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.636s" cx="447" cy="1171" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.64s" cx="447" cy="1189" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.644s" cx="465" cy="1081" r="1.6" fill="#7A8398"/>
+<circle cx="465" cy="1081" r="7.6" fill="#E2E8F0"/>
 <circle class="cell" style="animation-delay:0.648s" cx="465" cy="1099" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.652s" cx="465" cy="1117" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.656s" cx="465" cy="1135" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.66s" cx="465" cy="1153" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.656s" cx="465" cy="1135" r="4.6" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.66s" cx="465" cy="1153" r="4.6" fill="#F87171"/>
 <circle class="cell" style="animation-delay:0.664s" cx="465" cy="1171" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.668s" cx="465" cy="1189" r="1.6" fill="#7A8398"/>
-<circle cx="483" cy="1081" r="7.6" fill="#E2E8F0"/>
-<circle class="cell" style="animation-delay:0.676s" cx="483" cy="1099" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.68s" cx="483" cy="1117" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.684s" cx="483" cy="1135" r="6.0" fill="#EF4444"/>
-<circle class="cell" style="animation-delay:0.688s" cx="483" cy="1153" r="4.6" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.668s" cx="465" cy="1189" r="4.6" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.672s" cx="483" cy="1081" r="3.2" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.676s" cx="483" cy="1099" r="3.2" fill="#F87171"/>
+<circle class="cell" style="animation-delay:0.68s" cx="483" cy="1117" r="7.4" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.684s" cx="483" cy="1135" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.688s" cx="483" cy="1153" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.692s" cx="483" cy="1171" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.696s" cx="483" cy="1189" r="6.0" fill="#EF4444"/>
-<circle class="cell" style="animation-delay:0.7s" cx="501" cy="1081" r="3.2" fill="#F87171"/>
-<circle class="cell" style="animation-delay:0.704s" cx="501" cy="1099" r="3.2" fill="#F87171"/>
-<circle class="cell" style="animation-delay:0.708s" cx="501" cy="1117" r="7.4" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.696s" cx="483" cy="1189" r="7.4" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.7s" cx="501" cy="1081" r="6.0" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.704s" cx="501" cy="1099" r="1.6" fill="#7A8398"/>
+<circle class="cell" style="animation-delay:0.708s" cx="501" cy="1117" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.712s" cx="501" cy="1135" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.716s" cx="501" cy="1153" r="1.6" fill="#7A8398"/>
 <circle class="cell" style="animation-delay:0.72s" cx="501" cy="1171" r="1.6" fill="#7A8398"/>
-<circle class="cell" style="animation-delay:0.724s" cx="501" cy="1189" r="7.4" fill="#EF4444"/>
+<circle class="cell" style="animation-delay:0.724s" cx="501" cy="1189" r="1.6" fill="#7A8398"/>
 <text x="44" y="1223" class="lab">Less</text>
 <circle cx="92" cy="1219" r="1.6" fill="#7A8398"/>
 <circle cx="110" cy="1219" r="3.2" fill="#F87171"/>
@@ -243,7 +243,7 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <circle cx="164" cy="1219" r="7.4" fill="#EF4444"/>
 <text x="182" y="1223" class="lab">More</text>
 <circle cx="264" cy="1219" r="7.4" fill="#E2E8F0"/><text x="278" y="1223" class="lab">Best day</text>
-<text x="580" y="1066" class="lab">Current streak</text><text x="580" y="1092" font-size="22" font-weight="700" fill="#F1F5F9">1 days</text>
+<text x="580" y="1066" class="lab">Current streak</text><text x="580" y="1092" font-size="22" font-weight="700" fill="#F1F5F9">2 days</text>
 <text x="580" y="1118" class="lab">Best streak</text><text x="580" y="1144" font-size="22" font-weight="700" fill="#F1F5F9">4 days</text>
-<text x="580" y="1170" class="lab">Contributions, this year</text><text x="580" y="1196" font-size="22" font-weight="700" fill="#F1F5F9">182</text>
+<text x="580" y="1170" class="lab">Contributions, this year</text><text x="580" y="1196" font-size="22" font-weight="700" fill="#F1F5F9">199</text>
 <text x="24" y="1296" font-size="13" fill="#A8B1C2">github.com/Akhil-Pisipati</text><text x="836" y="1296" font-size="12" fill="#94A3B8" text-anchor="end">Updated daily</text></svg>
