@@ -40,7 +40,7 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <rect x="376" y="176" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="396" y="216" font-size="28" font-weight="700" fill="#F1F5F9">0</text><text x="396" y="238" class="lab">Stars</text>
 <rect x="602" y="176" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="216" font-size="28" font-weight="700" fill="#F1F5F9">5</text><text x="622" y="238" class="lab">Followers</text>
 <rect x="376" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="396" y="308" font-size="28" font-weight="700" fill="#F1F5F9">242</text><text x="396" y="330" class="lab">Contributions, this year</text>
-<rect x="602" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="308" font-size="28" font-weight="700" fill="#F1F5F9">3</text><text x="622" y="330" class="lab">Current streak, days</text>
+<rect x="602" y="268" width="210" height="76" rx="16" fill="#14161D" stroke="#272A36"/><text x="622" y="308" font-size="28" font-weight="700" fill="#F1F5F9">0</text><text x="622" y="330" class="lab">Current streak, days</text>
 <rect x="24.5" y="388.5" width="811" height="88" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="414" class="lab">About</text><text x="44" y="442" font-size="17" font-style="italic" fill="#F1F5F9">“Ship small, learn fast.”</text><text x="44" y="464" font-size="14" fill="#A8B1C2">Currently building My Bud, a planner web app.</text>
 <text x="24" y="512" class="h">Pinned projects</text>
 <rect x="24.5" y="526.5" width="397" height="104" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="560" font-size="17" font-weight="700" fill="#F1F5F9">implied-volatility-surface</text><text x="44" y="584" font-size="13" fill="#A8B1C2">A Python toolkit and dashboard for implied-volati...</text><circle cx="50" cy="608" r="5" fill="#DC2626"/><text x="62" y="612" font-size="13" fill="#A8B1C2">Python</text><text x="194" y="612" font-size="13" fill="#A8B1C2">Stars 0</text><text x="276" y="612" font-size="13" fill="#A8B1C2">Forks 0</text>
@@ -249,7 +249,7 @@ text{font-family:"Segoe UI", system-ui, -apple-system, sans-serif}
 <circle cx="164" cy="1219" r="7.4" fill="#EF4444"/>
 <text x="182" y="1223" class="lab">More</text>
 <circle cx="264" cy="1219" r="7.4" fill="#E2E8F0"/><text x="278" y="1223" class="lab">Best day</text>
-<text x="580" y="1066" class="lab">Current streak</text><text x="580" y="1092" font-size="22" font-weight="700" fill="#F1F5F9">3 days</text>
+<text x="580" y="1066" class="lab">Current streak</text><text x="580" y="1092" font-size="22" font-weight="700" fill="#F1F5F9">0 days</text>
 <text x="580" y="1118" class="lab">Best streak</text><text x="580" y="1144" font-size="22" font-weight="700" fill="#F1F5F9">4 days</text>
 <text x="580" y="1170" class="lab">Contributions, this year</text><text x="580" y="1196" font-size="22" font-weight="700" fill="#F1F5F9">242</text>
 <rect x="24.5" y="1282.5" width="811" height="250" rx="16" fill="#14161D" stroke="#272A36"/><text x="44" y="1312" class="h">Commit skyline, last 26 weeks</text>
